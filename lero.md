@@ -1,0 +1,1 @@
+como se vincula con otras vainas?
